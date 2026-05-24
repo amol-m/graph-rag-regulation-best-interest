@@ -1,0 +1,1 @@
+function gtag(){dataLayer.push(arguments)}let googleGa4Tag=document.body.dataset.googleGa4Tag;window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config",googleGa4Tag);let isInitialLoad=!0;document.addEventListener("turbo:load",()=>{isInitialLoad?isInitialLoad=!1:gtag("config",googleGa4Tag,{page_path:window.location.pathname})});
